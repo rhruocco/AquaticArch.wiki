@@ -1,6 +1,6 @@
-# Aquatic Arch [Tentative Title] will offer frantic 2-4 player action! 
+# Aquatic Arch _[Tentative Title]_ will offer frantic 2-4 player action! 
 
-## Theming _(Subject to Change)_
+## Theming _[Subject to Change]_
 The level takes place in a very old, seemingly never-ending sewer system. The sounds of players leaping around and exchanging gunfire is the nosiest the place has been in centuries, other than the occasional drip of water echoing throughout.
 
 ## Gameplay
