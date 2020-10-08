@@ -1,0 +1,4 @@
+# 10-7-2020
+While playing some Quake to get some inspiration and to better familiarize myself with it, I had a vision of an arch going through a level. I decided to go with this idea, as it seemed like a good thing to design around. I came up with a the theming as I was writing the manifesto: an old sewer system. I'm imagining a map that's silent apart from the player noises and an loop of the sound of water dripping in the distance, hopefully I can implement the former.
+
+Aside from creating this repo, the manifesto, the readme, and currently this very journal, I'll be making a 2D diagram. I'm currently thinking about whether or not I want to put some water underneath the Arch for players to swim in and exit out of at various spots on the map. I will see how I feel when making the diagram. I also need to think about how I want to design the side rooms; I know that they're going to have powerups/goodies of some sort, and that they should have corners.
