@@ -1,1 +1,1 @@
-# Welcome to the FirstQuakeMap (The Map is Currently Titled "Aquatic Arch") wiki!
+# Welcome to the Aquatic Arch wiki!
