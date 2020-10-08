@@ -1,4 +1,6 @@
-# Aquatic Arch _[Tentative Title]_ will offer frantic 2-4 player action! 
+# Aquatic Arch*  will offer frantic 2-4 player action! 
+
+*_Tentative Title_
 
 ## Theming _[Subject to Change]_
 The level takes place in a very old, seemingly never-ending sewer system. The sounds of players leaping around and exchanging gunfire is the nosiest the place has been in centuries, other than the occasional drip of water echoing throughout.
@@ -13,6 +15,7 @@ These openings will lead to side rooms containing goodies, as well as adequate s
 I intend to design the map symmetrically, so that players on either side of the map are in equal standing. Seeing as how this is my first map, I also think that this will be a good design restriction for me to ensure that things don't get too confusing for players.
 
 ### Ultimately, I want this map to be a fun and fair fight for whomever plays it, with the Arch serving as the main focal point of the map.
+
 
 
 
