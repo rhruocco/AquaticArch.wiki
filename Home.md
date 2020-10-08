@@ -1,1 +1,1 @@
-Welcome to the FirstQuakeMap [ArchFiend] wiki!
+# Welcome to the FirstQuakeMap [ArchFiend] wiki!
