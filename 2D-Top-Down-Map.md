@@ -1,0 +1,1 @@
+![Aquatic Arch Diagram](https://github.com/rhruocco/FirstQuakeMap/blob/master/aquaticarch.png?raw=true)
