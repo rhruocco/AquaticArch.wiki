@@ -5,3 +5,6 @@ Aside from creating this repo, the manifesto, the readme, and currently this ver
 
 # 10-7-2020 (cont)
 I just completed my Map Diagram. It turned out largely how I expected, but I decided to add some things like two pillars adjacent to the arch, and a higher ceiling for the side rooms on the left and right. I also added some ledges on diagonal corners of the room with powerups.
+
+# 10-21-2020
+Much has been done since the previous entries. For starters, I created and shaped the basic layout of the map last week. I mostly stuck to the diagram, and I was able to playtest with three people from class, and that was very illuminating. The main takeaway for me was that the map was too big. So during my revision process, I shrunk it immensely. Overall it seemed like my playtesters quite enjoyed the map. One of them said he saw what I was going for, so that made me quite pleased.
