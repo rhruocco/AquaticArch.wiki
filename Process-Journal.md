@@ -34,3 +34,11 @@ One change that I decided _not_ to make is an underwater section underneath the 
 ![](https://github.com/rhruocco/AquaticArch/blob/master/images/Screenshot%20(559).png?raw=true)
 
 My next task will be to transform the map from a drab looking orange box to a creepy old sewer, complete with some dripping water to make up for the lack of any in the level.
+
+# 10-29-2020
+As of last night, Aquatic Arch is complete!
+
+Yesterday was a long session of texturing, lighting, and last minute design changes that I surely should've done sooner.
+
+
+
