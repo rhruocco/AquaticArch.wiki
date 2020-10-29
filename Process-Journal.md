@@ -40,5 +40,42 @@ As of last night, Aquatic Arch is complete!
 
 Yesterday was a long session of texturing, lighting, and last minute design changes that I surely should've done sooner.
 
+Overall reception of the map from last week's playtest was lukewarm, I'd say. Unfortunately one player was unable to participate because they were in the process of redownloading NQuake, so measuring how most players would like the map based on these stats alone was a bit difficult.
+
+![](https://github.com/rhruocco/AquaticArch/blob/master/enjoyment.PNG?raw=true)
+![](https://github.com/rhruocco/AquaticArch/blob/master/fidningpowerups.PNG?raw=true)
+![](https://github.com/rhruocco/AquaticArch/blob/master/findingothers.PNG?raw=true)
+![](https://github.com/rhruocco/AquaticArch/blob/master/layout.PNG?raw=true)
+![](https://github.com/rhruocco/AquaticArch/blob/master/strategicplacement.PNG?raw=true)
+![](https://github.com/rhruocco/AquaticArch/blob/master/strategicplacement.PNG?raw=true)
+
+For that last one, the reason I received a 10 from one player was because I accidentally included a spawn point inside of a brush, meaning they had to kill themselves via the console everytime they spawned there. A foolish mistake, but an easy fix.
+
+Overall, I still didn't really feel satisfied with the core level design of the map. I thought there was a decent level in there, somewhere, but it hadn't been fully realized.
+
+The map was, still, too big. So, I needed to slim it down by moving the surrounding walls closer together. I also decided to bring the ceiling down quite a bit, because I think the empty space overhead was making the map feel quite empty. I also made the side rooms more cramped as part of another big change which I'll go into later.
+
+I still wanted the arch in the center to be the...well, centerpiece of the map. But, after two playtests, I realized that having a long bridge across your map was not very fun...at all. So I made three major changes to it. First, I brought it closer to the floor, so that players below had an easier shot at those above them. Then, I added a pillar in the middle of the arch, so that players on opposite ends of it can't see each other. Finally, I added an octagon around said pillar that players could run around, complete with some armor to entice them to go to it. I also moved some pillars so that they made tiny, makeshift walls around the octagon, to provide some cover for those on it, and to give those who may want to fight on it a semi-enclosed space to do so.
+
+I also added smaller versions of the pillar in the middle to the empty spaces beneath the arch, to break up the long stretches of emptiness that were there prior.
+
+Another grip I had with the map: the hallways were too long! For most hallways in the map, I solved this problem by simply placing a pillar in the middle of them, that way players had something to use as cover if they met each other there.
+
+For the hallways on the second floor, which were WAY too long, I broke them up by adding a hole in the floor, with some planks above it forming an X. I wanted players to see across this hole, but not jump over it, and since there wasn't a glass texture, this was the second best thing.
+
+Finally, I also managed to solve the map's boring flatness. This was done by adjusting the heights of the side room floors while maintaining the height of the main room floor, and then adding ramps. They might seem like simple changes, but I think they go a long way in making the map feel much better to play on, as well as giving it a fair bit of new strategy.
+
+As I mentioned earlier, I condensed the side rooms. I did this by both bringing down the ceiling and raising the floor. I also added platforms above the north and south exits of both of these rooms, providing additional safety to players entering from them. This makes them far less wide and open, and, hopefully, will see an increase in player foot traffic.
+
+# 10/29/2020 (cont)
+My other big task was lighting and texturing the map. In texturing, I tried to go for an old, industrial look, as the initial idea was an abandoned sewer. I didn't go for an exact palette, but I tried to contrast the a bright wall with a dark floor. John Romero's tip about changing textures when you change floor/ceiling height was one I took to heart, and I think my map is much better for it. Thinking about this rule is what got me to realize my map was too flat in the first place!
+
+Lighting was less an exact science, and more about getting my map to look bright enough to not confuse players. I tried to eliminate all pockets of darkness, and let the shadows come naturally. Putting lights on opposite ends of pillars gave me some cool diagonal shadows, and the torches in the center have the effect of grounding the player in the space their in.
+
+# 10/29/2020 (conclusion)
+[Video Walkthrough](https://youtu.be/fCXOEeIYhaA)
+The map is now done, after about 3 weeks of work on it. Overall, I am happy with the finished product. Now that I've got the basics down, I think I could make an even better map next time, maybe one with an totally asymmetrical layout. But still, I'm proud of Aquatic Arch. I'm just happy that it looks and feels like a Quake map, not someone learning the tools. Throughout the design process, I couldn't silence this nagging feeling that something was missing, and that it wasn't quite where I wanted it to be, but thanks to the changes I made yesterday, I don't have that feeling anymore. Here's to more, even better maps in the future!
+
+
 
 
